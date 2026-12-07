@@ -655,7 +655,7 @@ python3 nachgerechnet und gerundet; Eingangswerte stammen aus diesem Dokument, A
 - **Denkfehler:** Triebwerke laufen oft gedrosselt oder in Pausen, und ein Rest Treibstoff ist nicht nutzbar →
   reale Brenndauern weichen ab.
 - **Beispiel:** RL10B-2: ṁ = 110 kN / (465 s · g₀) ca. 24,1 kg/s; mit angenommen 30 t Treibstoff →
-  t ca. 1240 s ≈ ca. 21 min. NSTAR mit angenommen 100 kg Xenon bei ca. 3 mg/s → ca. 3,3 · 10⁷ s ≈ ca. 380 Tage.
+  t ca. 1240 s ≈ ca. 21 min. NSTAR mit angenommen 100 kg Xenon bei ca. 3 mg/s → ca. 3,33 · 10⁷ s ≈ ca. 386 Tage.
 
 ### F6 – Schub-Gewichts-Verhältnis
 - **Stufe 1:** Ist der Schub größer als das Gewicht, hebt die Rakete ab. Ist er kleiner, bleibt sie stehen.
@@ -727,7 +727,8 @@ meist eine zusätzliche Rechenaufgabe) – jede Stufe sieht also 5 Fragen. **Bes
 Fragetypen: **MC** (Multiple Choice, genau eine richtige Antwort ✓), **W/F** (wahr/falsch), **Zahl**
 (Zahleneingabe; richtig, wenn die Abweichung höchstens die angegebene Toleranz in % beträgt).
 Alle Antworten stammen aus diesem Dokument; Rechenaufgaben mit g₀ = 9,80665 m/s² und python3 nachgerechnet.
-Rechenaufgaben zu F5 und F6 sind mit exaktem g₀ und Toleranz formuliert. „Nachlesen“ verweist auf die angegebene Stelle.
+Gerundete Zwischenwerte aus den Beispielen (z. B. F5 ca. 1240 s, F7 ca. 7540 m/s) *nicht* als Quiz-Lösung verwenden:
+immer ungerundet mit exaktem g₀ rechnen und eine Toleranz angeben (F5 z. B. 1244 s ± 2 %). „Nachlesen“ verweist auf die angegebene Stelle.
 
 ### Quiz Grundlagen (Kernprinzip, Antriebe ohne Verbrennung)
 1. **MC · alle:** Warum funktioniert eine Rakete auch im Weltall? – Sie stößt sich an der Luft ab · ✓ Sie wirft Gas
@@ -824,8 +825,8 @@ Rechenaufgaben zu F5 und F6 sind mit exaktem g₀ und Toleranz formuliert. „Na
    *Nachlesen:* F5 und Rechner 3.
 4. **MC · alle:** Gleicher Schub, gleiche Treibstoffmenge, aber höherer Isp – was passiert? – ✓ Längere Brenndauer ·
    Kürzere Brenndauer · Keine Änderung · Mehr Schub. *Erklärung:* `t = m_T · Isp · g₀ / F`. *Nachlesen:* F5.
-5. **MC · St. 1–2:** Wie lange reichen angenommen 100 kg Xenon für NSTAR (ca. 3 mg/s)? – ca. 4 Tage · ca. 38 Tage ·
-   ✓ ca. 380 Tage · ca. 3800 Tage. *Erklärung:* 100 kg / 3 mg/s ≈ 3,3 · 10⁷ s ≈ 380 Tage. *Nachlesen:* F5, Beispiel.
+5. **MC · St. 1–2:** Wie lange reichen angenommen 100 kg Xenon für NSTAR (ca. 3 mg/s)? – ca. 4 Tage · ca. 39 Tage ·
+   ✓ ca. 386 Tage · ca. 3860 Tage. *Erklärung:* 100 kg / 3 mg/s ≈ 3,33 · 10⁷ s ≈ 386 Tage. *Nachlesen:* F5, Beispiel.
 6. **Zahl · St. 3:** RL10B-2: F = 110 kN, Isp = 465 s, angenommen 30 000 kg Treibstoff. t = m_T · Isp · g₀ / F in s
    (g₀ = 9,80665 m/s²)? – ✓ ca. 1244 s ≈ 21 min (Toleranz 2 %). *Nachlesen:* F5.
 
